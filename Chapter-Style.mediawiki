@@ -1,3 +1,5 @@
+There is a global variable `\chapdir` that is set to the current working directory
+
 == File List ==
 Ultimately, we would like each chapter folder to contain separate files for each 
 * section
@@ -8,7 +10,7 @@ as well as the '''overall chapter file'''.
 == Subfolder ==
 There should be a subfolder for pictures and things-that-are-made-into-pics (i.e. tikz figures).  This subfolder should be called 
 * pics
-and is including in macros.tex as places to look for .jpeg, .jpg, .png, and .pdf
+
 
 == Main File ==
 Each chapter's main file should be of the format ##00.tex and contain
