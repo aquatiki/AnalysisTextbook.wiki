@@ -29,7 +29,11 @@ There are also many stylistic element we borrow from here:
 == Details ==
 Of course, none of these pre-defined formats is perfect for our needs.  We detail the specifics of our individual project here:
 
-; [[Overall layout]] : What files hold what, how should the directories be organized, file formats, etc.
-; [[Chapter Style]] : What needs to be in the chapter folders, what should every chapter have in common, etc.
-; [[Lab Style]] : The first section of each chapter is typically the worksheet that starts class (or is done as homework after a test).  How should they be laid out?
-; [[Tikz]] : We make most of our own examples/illustrations in a graphical programming language called Tikz.  It is hard.
+===[[Overall layout]]=== 
+What files hold what, how should the directories be organized, file formats, etc.
+===[[Chapter Style]]===
+What needs to be in the chapter folders, what should every chapter have in common, etc.
+===[[Lab Style]]=== 
+The first section of each chapter is typically the worksheet that starts class (or is done as homework after a test).  How should they be laid out?
+===[[Tikz]]===
+We make most of our own examples/illustrations in a graphical programming language called Tikz.  It is hard.
