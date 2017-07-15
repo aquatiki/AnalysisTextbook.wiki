@@ -1,4 +1,4 @@
-== Files ==
+== File List ==
 Ultimately, we would like each chapter folder to contain separate files for each 
 * section
 ** lab
@@ -9,3 +9,18 @@ as well as the '''overall chapter file'''.
 There should be a subfolder for pictures and things-that-are-made-into-pics (i.e. tikz figures).  This subfolder should be called 
 * pics
 and is including in macros.tex as places to look for .jpeg, .jpg, .png, and .pdf
+
+== Main File ==
+Each chapter's main file should be of the format ##00.tex and contain
+* the opening image and declaration
+* introductory text for the first page
+* minitoc and text
+* the setup for each section
+** new page
+** declare the section
+** input lab
+** new page
+** input text of section
+** new page
+** input exercises
+* review section text
