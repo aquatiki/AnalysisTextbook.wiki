@@ -1,0 +1,39 @@
+== Main.tex ==
+The main file is called -- strangely enough -- "main.tex".  This page references the 
+* class file, 
+* glossary
+* macros
+* aesthetics
+and makes the overall PDF.  It creates the
+* title page
+* copyright page
+* table of contents
+and all the parts, and chapters.  In the back, it makes the bibliography.
+
+== Outline ==
+The biggest, overall outline of the book is
+* front matter (TOC, etc)
+* main matter (chapters)
+* back matter (glossary, etc.)
+
+The main matter breaks down into 4 sections of 4 chapters each
+* A Basics
+** 1. Functions
+** 2. Limits
+** 3. Parents
+** 4. Transformation
+* B Exponents
+** 5. Power functions
+** 6. Exponentials
+** 7. Logs
+** 8. e/infinities
+* C Trig
+** 9. Basics
+** 10. Identities
+** 11. Non-right
+** 12. polar
+* D Discrete
+** 13. Regression
+** 14. Probability
+** 15. SSS
+** 16. Radices
