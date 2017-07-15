@@ -1,0 +1,35 @@
+Welcome to the AnalysisTextbook wiki!  This is information about the textbook and how it is put together.
+
+== LaTeX ==
+Here are some general links about getting started understanding LaTeX (pronounced luh-TECK).  LaTeX is a programming language for making books, where one first creates files in code, and then a compiler makes them into something read (typically, a PDF).  LaTeX is based off of the original programming language TeX.  You will need software to see if what you are typing in the code is what you want, or even works!  For the Mac, the best setup is to install MacTex, a total package solution:
+* [https://www.tug.org/mactex/]
+It comes with the code editor TexShop and the GUI (Graphical User Interface) LaTeXiT.
+
+For a beginning introduction to LaTeX, read the wiki book:
+* [https://en.wikibooks.org/wiki/LaTeX]
+
+==  Math ==
+LaTeX is very useful for typesetting very complicated mathematical equations and symbols, yet leaving them easily revisable.  There is a helpful section in the wikibook (see above) on "Technical Texts". 
+There is a wonderful GUI for the Mac called "Daum Equation Editor" in the App Store for free.  There are also online boxes:
+* [https://www.codecogs.com/latex/eqneditor.php]
+* [http://www.hostmath.com/]
+* [http://www.sciweavers.org/free-online-latex-equation-editor]
+amongst other.
+
+== BYUTextbook ==
+LaTeX is '''''very''''' wide open, so it is helpful to use other people's initialization efforts, and not re-invent the wheel every time.  To that end, we are using the framework created by the BYU optics professors J. Peatross and M. Ware:
+* [http://optics.byu.edu/CLSFile.aspx]
+Their actual textbook is available for free here:
+* [http://optics.byu.edu/textbook.aspx]
+
+== Legrand Orange ==
+There are also many stylistic element we borrow from here:
+* [https://www.latextemplates.com/template/the-legrand-orange-book]
+
+== Details ==
+Of course, none of these pre-defined formats is perfect for our needs.  We detail the specifics of our individual project here:
+
+; [[Overall layout]] : What files hold what, how should the directories be organized, file formats, etc.
+; [[Chapter Style]] : What needs to be in the chapter folders, what should every chapter have in common, etc.
+; [[Lab Style]] : The first section of each chapter is typically the worksheet that starts class (or is done as homework after a test).  How should they be laid out?
+; [[Tikz]] : We make most of our own examples/illustrations in a graphical programming language called Tikz.  It is hard.
