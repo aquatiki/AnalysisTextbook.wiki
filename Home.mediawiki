@@ -16,7 +16,7 @@ There is a wonderful GUI for the Mac called "Daum Equation Editor" in the App St
 * [http://www.sciweavers.org/free-online-latex-equation-editor]
 amongst other.
 
-== BYUTextbook ==
+== [[BYUTextbook]] ==
 LaTeX is '''''very''''' wide open, so it is helpful to use other people's initialization efforts, and not re-invent the wheel every time.  To that end, we are using the framework created by the BYU optics professors J. Peatross and M. Ware:
 * [http://optics.byu.edu/CLSFile.aspx]
 Their actual textbook is available for free here:
