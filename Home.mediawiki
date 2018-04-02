@@ -1,7 +1,7 @@
 Welcome to the AnalysisTextbook wiki!  This is information about the textbook and how it is put together.
 
 == LaTeX ==
-Here are some general links about getting started understanding LaTeX (pronounced luh-TECK).  LaTeX is a programming language for making books, where one first creates files in code, and then a compiler makes them into something read (typically, a PDF).  LaTeX is based off of the original programming language TeX.  You will need software to see if what you are typing in the code is what you want, or even works!  For the Mac, the best setup is to install MacTex, a total package solution:
+Here are some general links about getting started understanding LaTeX (pronounced LAH-teck).  LaTeX is a programming language for making books, where one first creates files in code, and then a compiler makes them into something read (typically, a PDF).  LaTeX is based off of the original programming language TeX.  You will need software to see if what you are typing in the code is what you want, or even works!  For the Mac, the best setup is to install MacTex, a total package solution:
 * [https://www.tug.org/mactex/]
 It comes with the code editor TexShop and the GUI (Graphical User Interface) LaTeXiT.
 
@@ -10,7 +10,7 @@ For a beginning introduction to LaTeX, read the wiki book:
 
 ==  Math ==
 LaTeX is very useful for typesetting very complicated mathematical equations and symbols, yet leaving them easily revisable.  There is a helpful section in the wikibook (see above) on "Technical Texts". 
-There is a wonderful GUI for the Mac called "Daum Equation Editor" in the App Store for free.  There are also online boxes:
+There is a wonderful GUI for the Mac called "Daum Equation Editor" in the App Store for free.  There are also online editors:
 * [https://www.codecogs.com/latex/eqneditor.php]
 * [http://www.hostmath.com/]
 * [http://www.sciweavers.org/free-online-latex-equation-editor]
